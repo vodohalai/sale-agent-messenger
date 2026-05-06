@@ -1,0 +1,5 @@
+DEEPSEEK_API_KEY=your_deepseek_api_key
+FACEBOOK_APP_SECRET=your_facebook_app_secret
+FACEBOOK_PAGE_ACCESS_TOKEN=your_page_access_token
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=admin123

@@ -1,0 +1,11 @@
+name = "sale-agent-messenger"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sale-agent-messenger-db"
+database_id = "8b94b508-2225-4c41-b9e1-2eeebcaea665"
+
+[vars]
+FB_VERIFY_TOKEN = "<YOUR_FB_VERIFY_TOKEN>"
